@@ -73,3 +73,43 @@ This system has three types of users:
 All data is stored via smart contract. No external database is used.
 # dapp
 # Missing-person-management-system-
+
+---
+
+## Git Workflow & Contribution
+
+We welcome contributions! To get started with Git and contribute to this project:
+
+### Clone the Repository
+```bash
+git clone https://github.com/faysal2572/Missing-person-management-system-.git
+cd Missing-person-management-system-
+```
+
+### Create a Branch
+```bash
+git checkout -b your-feature-branch
+```
+
+### Make Changes and Commit
+```bash
+git add .
+git commit -m "Describe your changes"
+```
+
+### Push and Create Pull Request
+```bash
+git push origin your-feature-branch
+```
+Go to GitHub and open a Pull Request for your branch.
+
+### Reporting Issues
+If you find a bug or want to request a feature, please open an issue on the [GitHub Issues page](https://github.com/faysal2572/Missing-person-management-system-/issues).
+
+### Guidelines
+- Follow the existing code style
+- Write clear commit messages
+- Make sure your code builds and passes tests
+- Be respectful and constructive in code reviews
+
+Thank you for contributing!
